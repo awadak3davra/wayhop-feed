@@ -1,0 +1,11 @@
+release=25.12.7
+target=bcm27xx
+subtarget=bcm2711
+pkgarch=aarch64_cortex-a72
+pkg_format=apk
+kernel_version=6.12.122
+kernel_dep=kernel=6.12.122~131b7da9586335d6f9e9f69d4613707d-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=35795 sha256=1cbfd801130e4163242bbe6f579d17abca1999d42ab4438706c2345be0892409
+file=kmod-amneziawg-6.12.122.3.1.20261113.02-r2.apk size=43768 sha256=c87f4043b4b8f892e6ed5a7b3d90659c30649d36ce2bcef561ab15c9c4d411ec
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4156 sha256=2c1a3c9bc064c5094fa1ddc7a77d1dccfa39a187062eea60158cf21f5bb0b074
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29961 sha256=53b168c78b3412da23ddd23567d6980bef701d8609af80537c7c41734ef27332

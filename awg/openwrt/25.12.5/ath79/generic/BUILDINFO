@@ -1,0 +1,11 @@
+release=25.12.5
+target=ath79
+subtarget=generic
+pkgarch=mips_24kc
+pkg_format=apk
+kernel_version=6.12.94
+kernel_dep=kernel=6.12.94~f58943ca8e5ad0ff489b492a7983a376-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=34004 sha256=c37336513ad82b5799d62707a1835b4dfa266155284e05cae5660c54a49510d3
+file=kmod-amneziawg-6.12.94.3.1.20261113.02-r2.apk size=45324 sha256=aba8281c9f51fc9e2bd9e673d3df13980cede48f22759e1ba2f0c998f8c462ba
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4157 sha256=1056117cdaf051a2dcc73bad58d0afe7064731a5ab47debe533339aece906f18
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29963 sha256=79eff1d9f56a63d0132fba78d2c2181cb9abd2b5710829e1a18025e5864d7b14

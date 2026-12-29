@@ -1,0 +1,11 @@
+release=25.12.7
+target=mvebu
+subtarget=cortexa9
+pkgarch=arm_cortex-a9_vfpv3-d16
+pkg_format=apk
+kernel_version=6.12.122
+kernel_dep=kernel=6.12.122~aa9932e0116a0cc8040c631c90cc2541-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=35539 sha256=e12198f40797ddc4c9bb26a413c04ff4b845cac141e91d3b2883cb2b2a3d508a
+file=kmod-amneziawg-6.12.122.3.1.20261113.02-r2.apk size=43482 sha256=b3c79d4b6e184b700eb439a1db5c6d4b0ceab72caccef13f73fcf70365721254
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4159 sha256=117da2b383ebd4781ef9306a7301ce4e358b0576b0a7a9f1a0f829dc8ab49cce
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29967 sha256=5c4cea014b49278c479dc83b87af6d482aa0283f1a2ecd1309b89c63cf6179a4

@@ -1,0 +1,11 @@
+release=25.12.7
+target=malta
+subtarget=le
+pkgarch=mipsel_24kc
+pkg_format=apk
+kernel_version=6.12.122
+kernel_dep=kernel=6.12.122~26048272d23a56ec0c8e2e924e6cb0c0-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=33420 sha256=6fe5cf3d017a648335d7b190f17c5260504aef3e785e141e5e22239aeac60aab
+file=kmod-amneziawg-6.12.122.3.1.20261113.02-r2.apk size=45758 sha256=e50f8e2ac51acc5f5a68934c8023a4453a5995c0c1c73c47ef6b989e5a383a09
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4155 sha256=cfceb91d2943e1df004bfd29bb6342f634bc41e6627b27e846471b199056a244
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29960 sha256=fd0b3b566f4e299d901f25448cea4f7b3eeaa262cefad5801c2473c5e44c3bdc

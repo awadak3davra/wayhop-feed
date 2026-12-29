@@ -1,0 +1,11 @@
+release=25.12.5
+target=x86
+subtarget=64
+pkgarch=x86_64
+pkg_format=apk
+kernel_version=6.12.94
+kernel_dep=kernel=6.12.94~a7bc15f451f9652701ba04af9cfb0b95-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=35501 sha256=eebc7fb105d6a616f97eefaf49b2188e69b97ee82af4ae67078041d5f107d83b
+file=kmod-amneziawg-6.12.94.3.1.20261113.02-r2.apk size=41118 sha256=e5d0f3c34df0a409b15feaaa7db0e6d71100f534649e4931c8b3edaf43a2c2f9
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4155 sha256=c3afe5a8485619944a92be26084c633f1bd64d3d9f37387601d00221ab8bdd93
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29954 sha256=bf8aa320d5ac677e7cebb8f401839a83a8100bddd297a0f8e5df53ef600bf7d0

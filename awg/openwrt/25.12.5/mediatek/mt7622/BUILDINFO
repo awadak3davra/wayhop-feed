@@ -1,0 +1,11 @@
+release=25.12.5
+target=mediatek
+subtarget=mt7622
+pkgarch=aarch64_cortex-a53
+pkg_format=apk
+kernel_version=6.12.94
+kernel_dep=kernel=6.12.94~5721f98a447ca737b75326f25e62c50c-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=35668 sha256=ed2b2f0811e3f009307ab7d85754409cd237f3b96e5b80a3906eacb365780e8f
+file=kmod-amneziawg-6.12.94.3.1.20261113.02-r2.apk size=42999 sha256=2bd706f1593320a5ddf396c1dfbb3f66b7a3614029c8ba72c3ff817f8d018df4
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4160 sha256=b9ba46029d8fffd5777373cdf774370e8d087f965d8c066948f9d8fbb2fd3b0a
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29964 sha256=10f3570cf46aab38a132b511585c980bf139c5629d4ddebd903c264d0e09a6ff

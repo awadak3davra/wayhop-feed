@@ -1,0 +1,11 @@
+release=25.12.5
+target=armsr
+subtarget=armv8
+pkgarch=aarch64_generic
+pkg_format=apk
+kernel_version=6.12.94
+kernel_dep=kernel=6.12.94~ba5ca7f3e73618aeece9cc1c14e512c2-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=35778 sha256=c2edf4f2112069eb6e7da3f4cd0c907c731d03589e420820195b27318762557a
+file=kmod-amneziawg-6.12.94.3.1.20261113.02-r2.apk size=43317 sha256=92cbdd9e81ebfc51bb8d9b5de451f5bb760206cf6c05e4474bc13d6a4013e61a
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4159 sha256=14271164016335c42a335664b9483b6116df4f78b60f33e19f4ec20a6b473dd9
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29958 sha256=82b3e9710ed2e3e951b4414725d8a97051911d33b54deac118d82f9f7c4b96fe

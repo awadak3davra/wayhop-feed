@@ -1,0 +1,11 @@
+release=25.12.7
+target=qualcommax
+subtarget=ipq807x
+pkgarch=aarch64_cortex-a53
+pkg_format=apk
+kernel_version=6.12.122
+kernel_dep=kernel=6.12.122~e199d0f4ffa8b6b85d28a817c0e67c65-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=35666 sha256=363163f750369ecb79e0d0f848a524dc3d1ff45bb21788a045565f987365cf54
+file=kmod-amneziawg-6.12.122.3.1.20261113.02-r2.apk size=43578 sha256=f42d773c8dfe2140865b60dd319005fb5d757c8f67d8c2ac4035a7c5a99e2e9b
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4162 sha256=344ee236b0868453d416f2c9d268e5716d54e56847f6c9c7560eb90fae4d6474
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29962 sha256=0fb1057297dfd8baa3966e1800d0b84dc28b95317f41448d214d590898570d8d

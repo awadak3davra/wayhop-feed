@@ -1,0 +1,11 @@
+release=25.12.5
+target=mediatek
+subtarget=filogic
+pkgarch=aarch64_cortex-a53
+pkg_format=apk
+kernel_version=6.12.94
+kernel_dep=kernel=6.12.94~5a6c1f71be683ae9980b15d3ce73e24d-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=35661 sha256=6d0ed197b47dbc5cb48f82c9d7097bed3c9f9a9f91abfa1c4e02098bc08fe921
+file=kmod-amneziawg-6.12.94.3.1.20261113.02-r2.apk size=43108 sha256=17dd36c269b4f7e3ffac3058ccc7eb48821f982b7c727fe97bfa17c1ccf88022
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4160 sha256=992129084b7248b3d626f62e5d33623cbd4f410fce3e47935ea127fc07f86686
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29959 sha256=5898e1f95a2826ffda301367bd696a75533e8c408cd0a538b90c1bde39053e33

@@ -1,0 +1,41 @@
+Package: amneziawg-go
+Version: 3.1.20261116-r2
+Source: https://github.com/amnezia-vpn/amneziawg-go
+License: MIT
+Section: net
+Priority: optional
+Maintainer: WayHop <noreply@wayhop.dev>
+Architecture: x64-3.2
+Installed-Size: 3457148
+Description: AmneziaWG 3.1 userspace daemon (amneziawg-go v3.1.20261116, WayHop low-memory build)
+Filename: amneziawg-go_3.1.20261116-r2_x64-3.2.ipk
+Size: 1485692
+SHA256sum: 401a793ebc0a9d2cf35b83c673d29d6ff78f66142a7c7ff9d55673f22b8ddeb0
+
+Package: amneziawg-tools
+Version: 3.1.20260812-r2
+Source: https://github.com/amnezia-vpn/amneziawg-tools
+License: GPL-2.0
+Section: net
+Priority: optional
+Maintainer: WayHop <noreply@wayhop.dev>
+Architecture: x64-3.2
+Installed-Size: 137856
+Description: AmneziaWG 3.1 configuration tool awg (amneziawg-tools v3.1.20260812, static)
+Filename: amneziawg-tools_3.1.20260812-r2_x64-3.2.ipk
+Size: 72965
+SHA256sum: b3d4ed86021f6b1ac87b24d4a319afeec5efd00e744bdf6362dde28718190a2f
+
+Package: wayhop
+Version: 0.6.8-1
+Architecture: x64-3.2
+Maintainer: WayHop <noreply@wayhop.dev>
+Section: net
+Priority: optional
+Installed-Size: 27145793
+Description: Self-hosted web panel to configure any VPN/proxy protocol on your router
+ (Entware/Keenetic build, installs under /opt). One static Go binary embedding the UI.
+Filename: wayhop_0.6.8-1_x64-3.2.ipk
+Size: 12673987
+SHA256sum: cfe71fd1249ff9b1eed6a807bdff43c8e5c63bd0329aba9b4b3531a0b816ce8e
+

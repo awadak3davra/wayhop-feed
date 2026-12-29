@@ -1,0 +1,11 @@
+release=25.12.7
+target=ipq40xx
+subtarget=generic
+pkgarch=arm_cortex-a7_neon-vfpv4
+pkg_format=apk
+kernel_version=6.12.122
+kernel_dep=kernel=6.12.122~19475509e7252b203c060e7be9333212-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=35625 sha256=b44d22ce4959b6a839cb3d5ef72ae0e1a07cb0e7591aaf51615b7348fd70bd64
+file=kmod-amneziawg-6.12.122.3.1.20261113.02-r2.apk size=43489 sha256=3152a081f61f4e3498cca9f657e4f203c6641974c038ac86c2ecb8317859405a
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4161 sha256=7c4ed7ac1c2959b538a1f35755429c5f53f6b2a7478633ab35c0d416cc19d3b8
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29969 sha256=ac2d0324f7df451ca2c64006c4eba7a4514c8add523fb1dd63d4b8d93ac651c3

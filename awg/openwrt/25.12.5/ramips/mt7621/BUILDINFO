@@ -1,0 +1,11 @@
+release=25.12.5
+target=ramips
+subtarget=mt7621
+pkgarch=mipsel_24kc
+pkg_format=apk
+kernel_version=6.12.94
+kernel_dep=kernel=6.12.94~35fb64ea09ee15c2f267bd5436b7f178-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=33421 sha256=87b442160b1ee4400e8c1c1771ce40c02cd62cc2fc0524c7168db98092973c6a
+file=kmod-amneziawg-6.12.94.3.1.20261113.02-r2.apk size=45753 sha256=0a38316d6621753c58392d86d60f8ab1f785e1da3a55f77f276b295a2330f4b2
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4158 sha256=724cc56f0741baee1d7da9a5e241020e84c4f781ab89dd89b260ad5c866ca676
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29964 sha256=dc35cb76ffcc958e9d38c2a55073a6d320f6a4fcf099759cf64bba337f410f10

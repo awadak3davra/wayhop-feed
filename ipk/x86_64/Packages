@@ -1,0 +1,29 @@
+Package: amneziawg-go
+Version: 3.1.20261116-r2
+Depends: kmod-tun
+Source: https://github.com/amnezia-vpn/amneziawg-go
+License: MIT
+Section: net
+Priority: optional
+Maintainer: WayHop <noreply@wayhop.dev>
+Architecture: x86_64
+Installed-Size: 3457148
+Description: AmneziaWG 3.1 userspace daemon (amneziawg-go v3.1.20261116, WayHop low-memory build)
+Filename: amneziawg-go_3.1.20261116-r2_x86_64.ipk
+Size: 1485654
+SHA256sum: 7ee6463eddd602bc00f2e9b8f0dec8829edc07ee3a8692014eb188e031333a4b
+
+Package: wayhop
+Version: 0.6.8-1
+Architecture: x86_64
+Maintainer: WayHop <noreply@wayhop.dev>
+Section: net
+Priority: optional
+Installed-Size: 27143324
+Description: Self-hosted web panel to configure any VPN/proxy protocol on your router,
+ with one-click failover, health checks, live traffic graphs and list-based routing.
+ One static Go binary embedding the UI; orchestrates sing-box plus engine plugins.
+Filename: wayhop_0.6.8-1_x86_64.ipk
+Size: 12674270
+SHA256sum: 960568348cf6d10be61f860326c0983b5372a1a508dd31540effb3e6afecb502
+

@@ -1,0 +1,11 @@
+release=25.12.5
+target=rockchip
+subtarget=armv8
+pkgarch=aarch64_generic
+pkg_format=apk
+kernel_version=6.12.94
+kernel_dep=kernel=6.12.94~5fab3a97d147fbf8146094eeebd78fd9-r1
+file=amneziawg-tools-3.1.20260812-r2.apk size=35782 sha256=9acf0d924bd9a7e929f778d2e721b4a694d57aa1ee31bee9fce9b73174e02af1
+file=kmod-amneziawg-6.12.94.3.1.20261113.02-r2.apk size=43335 sha256=c71c9da3af3e176c7b265d424c8575e51fd771fa563aeb08a0838d8a5a9751b8
+file=luci-i18n-amneziawg-ru-3.1.0.20260922-r2.apk size=4160 sha256=0e4cfbe5e322b15afff76dc498ff11dfac3dc8623fb6634e81dd77c6c714e74b
+file=luci-proto-amneziawg-3.1.0.20260922-r2.apk size=29965 sha256=a9f37334e321696a2f587190f68b1bda3ee89bf49ed42fbb84c7938997c6556c
